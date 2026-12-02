@@ -19,7 +19,7 @@
     "simple-jekyll-search": "^1.9.2"
   },
   "devDependencies": {
-    "axe-core": "^4.4.3",
+    "axe-core": "^4.14.1",
     "cached-path-relative": "^1.1.0",
     "cypress": "^15.21.2",
     "cypress-axe": "^1.7.0",
